@@ -1,37 +1,27 @@
-<!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>VGBC</title>
-        <link rel="stylesheet" href="../css/Home.css">
-    </head>
+{% extends 'base.html' %}
+{% load static %}
 
+{% block title %} Home | VGBC {% endblock %}
 
-<body>
-
-    <!-- NAVBAR -->
-     <nav class="navbar">
-        <h2> Video Game Book Club</h2>
-        <div class="nav-links">
-            <a href="Home.html">Home</a>
-            <a href="History.html">Past Games</a>
-            <a href="About.html">About</a>
-            <a href="Account.html">Account</a>
-        </div>
-     </nav>
-
+{% block content %}
      <!-- MAIN CONTENT -->
     <div class="box">
         <div class="container">
             <div class="card">
             <div class="card-content">
                 
-                <img src="../assets/Yakuza0.webp" alt="Chrono Trigger Artwork" class="splash-image">
+                <img src="{% static 'images/Yakuza0.webp' %}" alt="Yakuza0 Artwork" class="splash-image">
+                <script src="{% static 'js/main.js' %}" defer></script>
 
             <div class="card-inner">
+                {% if user.is_authenticated %}
+                    <h1>Welcome back, {{ user.username }}!</h1>
+                {% else %}
+
+                {% endif %}
+                <h2></h2>
                 <span class="badge">Current Game</span>
-                <h1>Yakuza 0</h1>
+                <h2>Yakuza 0</h2>
                   <p>Will the gang ever finish this game? <i>Find out next time on VGBC!</i></p>
                   <p>
                    
@@ -60,6 +50,4 @@
             </div>
         </div>
     </div>
-
-</body>
-</html>
+{% endblock %}

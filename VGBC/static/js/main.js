@@ -1,0 +1,1 @@
+console.log("This is a Debug test from Home page, learning how to use JS in site to make it LIVE")

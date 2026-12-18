@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %} History | VGBC {% endblock %}
+
+{% block content %}
+     <!-- MAIN CONTENT -->
+      <div class="box-DS">
+        <div class="container">
+
+            <div class="card">
+                <span class="badge"> Previously on Video Game Book Club</span>
+
+                <h1> Chrono Trigger </h1>
+
+                <a href="./Games/hollow-knight.html">
+                <img src="{% static 'images/Chrono.jpg' %}" alt="Chrono Trigger Artowrk" class="splash-image">
+                 </a>
+                <div style="clear: both;"></div>
+            </div>
+
+            <div class="card2">
+                <h2> Further back  </h2>
+
+                <a></a>
+                <img src="{% static 'images/HollowKnight.jpg' %}" alt="HollowKnight Artwork" class="mini-image">
+
+                <a href="./Games/sable.html">
+                <img src="{% static 'images/sable.jpg' %}" alt="Sable Artwork" class="mini-image">
+                </a>
+
+                <a href="./Games/TTYD.html">
+                <img src="{% static 'images/TTYD.jpg' %}" alt="TTYD Artwork" class="mini-image">
+                </a>
+
+                <a href="./Games/DarkSouls.html">
+                <img src="{% static 'images/DarkSouls.jpg' %}" alt="DarkSouls Artwork" class="mini-image">
+                </a>
+
+                <a href="./Games/Persona5.html">
+                <img src="{% static 'images/Persona.jpg' %}" alt="Persona 5 Royal Artwork" class="mini-image">
+                </a>
+            </div>
+        </div>
+
+      </div>
+{% endblock %}

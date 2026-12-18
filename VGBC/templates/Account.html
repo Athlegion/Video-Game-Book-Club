@@ -1,25 +1,9 @@
-<!DOCTYPE html>
-<html lang = "en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>VGBC</title>
-        <link rel="stylesheet" href="../css/Account.css">
-    </head>
+{% extends 'base.html' %}
+{% load static %}
 
-    <body>
-    
-        <!-- NAVBAR -->
-         <nav class="navbar">
-            <h2>Video Game Book Club</h2>
-            <div class="nav-links">
-                <a href="Home.html">Home</a>
-                <a href="History.html">History</a>
-                <a href="About.html">About</a>
-                <a href="Account.html">Account</a>
-            </div>
-         </nav>
+{% block title %} Account | VGBC {% endblock %}
 
+{% block content %}
         <!-- MAIN CONTENT -->
          <div class="box">
             <div class="container">
@@ -45,8 +29,4 @@
                 </div>
             </div>
          </div>
-
-    <!-- FIREBASE MODULE PLUGIN -->
-    <script type="module" src="../firebase.js"></script>
-    </body>
-</html>
+{% endblock %}

@@ -12,8 +12,12 @@ body {
 }
 
 .box {
+    min-height: calc(100vh - 86px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
     padding: 20px;
-    min-height: 100vh;
+    box-sizing: border-box;
 }
 
 .home-page{  
@@ -30,7 +34,8 @@ body {
 
 
 .container {
-    max-width: 900px;
+    width: 100%;
+    max-width: 500px;
     margin: 0 auto;
 }
 
@@ -64,6 +69,30 @@ body {
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+.card h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.card form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.card form p {
+    display: grid;
+    grid-template-columns: 90px 180px;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+
+.card form button {
+    margin-top: 10px;
 }
 
 /*
